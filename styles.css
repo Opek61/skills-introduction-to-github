@@ -1,0 +1,109 @@
+/* Genel Sayfa Stili */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #A7E3C0; /* Su yeşili */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Konteyner Stili */
+.container {
+    max-width: 600px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+/* Başlık Stili */
+h1 {
+    text-align: center;
+    color: #004D40;
+}
+
+/* Ürün Galerisi */
+.product-gallery {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Ürün Görselleri */
+.product-gallery img {
+    width: 100%; /* Sayfanın genişliğine uyum sağlar */
+    max-width: 300px; /* Maksimum genişliği 300px olarak belirler */
+    height: auto;
+    margin: 10px;
+    border-radius: 10px; /* Köşeleri yuvarlat */
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1); /* Hafif gölge efekti */
+}
+
+/* Ürün Videosu */
+.product-gallery video {
+    width: 100%;  /* Sayfanın genişliğine uyum sağlar */
+    max-width: 500px;  /* Maksimum genişlik 500px */
+    height: auto;  /* Oranı koruyarak yükseklik ayarlanır */
+    border-radius: 10px; /* Köşeleri hafif yuvarlak yap */
+    display: block;
+    margin: 20px auto; /* Ortalamak için */
+}
+
+/* Form Stili */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Form Elemanları */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buton Stili */
+button {
+    background-color: #00897B; /* Yeşil tonu */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 25px; /* Oval dikdörtgen */
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #00695C;
+}
+
+/* WhatsApp Bağlantısı */
+.whatsapp-contact {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.whatsapp-contact a {
+    text-decoration: none;
+    color: white;
+    background-color: #25D366;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Küçük ekranlara uyum sağlama (Mobil Duyarlılık) */
+@media (max-width: 600px) {
+    .product-gallery video {
+        max-width: 100%; /* Küçük ekranlarda tam uyum sağlasın */
+    }
+}
